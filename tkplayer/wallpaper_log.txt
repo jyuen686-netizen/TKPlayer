@@ -1,0 +1,14 @@
+22:44:43 --- 1.36 alpha stable starting: python.exe ['--window']
+22:44:44 --- 1.36 alpha stable: live wallpaper OFF, started with python.exe ['--window', '--source=spotify']
+22:44:46 Font for Don Toliver - No Pole: normal
+22:44:51 Font for Don Toliver - No Pole: normal
+22:45:26 Font for Too $hort - The Ghetto: throwupz.ttf
+22:46:08 Font for Johnny Cash - Cry! Cry! Cry! (2017 Remaster): normal
+22:47:01 Font for Childish Gambino - Redbone: normal
+22:48:14 Font for Kanye West - Bound 2: normal
+22:49:02 Font for J. Cole - cLOUDs: normal
+22:50:47 Font for Avril Lavigne - Sk8er Boi: normal
+22:51:46 Font for Baby Keem - 16: normal
+22:55:03 Font for A$AP Rocky - L$D: normal
+22:57:10 Font for Sublime - Waiting For My Ruca: normal
+22:58:41 Font for Weezer - Buddy Holly: normal
